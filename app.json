@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Skriva",
+    "slug": "skriva-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon-512.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "skriva",
+    "splash": {
+      "image": "./assets/logoskriva.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "my.skriva.mobile"
+    },
+    "android": {
+      "package": "my.skriva.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-512.png",
+        "backgroundColor": "#0A0A0B"
+      },
+      "permissions": [
+        "INTERNET",
+        "READ_MEDIA_IMAGES",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logoskriva-mark.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "apiBaseUrl": "https://skrivagateway.izzatifwat.workers.dev"
+    }
+  }
+}
